@@ -65,6 +65,11 @@ no network.
   random 37% walls 400x400 22.0 ms, perfect maze 551x551 (answer 24848)
   34.3 ms, serpentine 300x300 (answer 22724) 28.0 ms, pillar lattice
   550x550 57.6 ms, and the full 6-maze practice file 31.4 ms.
+- Independent re-verification before submission: the 3 public examples
+  again matched byte-for-byte on two consecutive grader-style runs each
+  (35-71 ms wall including interpreter start, reruns identical), and a
+  fresh batch of 400 random small mazes plus 7 degenerate cases agreed
+  with a plain reference BFS on every answer.
 
 ---
 
